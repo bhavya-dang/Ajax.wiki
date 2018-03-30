@@ -17,9 +17,7 @@
 
 ## Changes
 * Add your bot token in the ```botconfig.json``` file. Get your bot token from [Discord API portal](https://discordapp.com/developers/docs/intro)
-## Support
-[My Discord](https://discord.gg/YnBCs4D)<br>
-[Upvote](https://discordbots.org/bot/421925809532436481)<br>
-[Website](https://tritaxxcoder.github.io/tritaxai/)
+
+Tritax#2924
 &copy;A Coder's Hangout 2018
 
